@@ -1,1 +1,1 @@
-## [210815-스터디 그라운드 룰 정리](https://github.com/humanitas03/project/wiki/210815_-%EC%8A%A4%ED%84%B0%EB%94%94-GroundRule-%EC%A0%95%EB%A6%AC)
+## [210815-스터디 그라운드 룰 정리](https://github.com/toyProjectStudy/project/wiki/210815_-%EC%8A%A4%ED%84%B0%EB%94%94-GroundRule-%EC%A0%95%EB%A6%AC)
