@@ -10,7 +10,7 @@
 * 책이나 개념적인 부분의 학습 보다는 최종 아웃풋의 구현 초점
 * 서비스 실 배포 까지를 목표
 	* 배포 방식에 대해서는 추후 더 구체화 해보도록 하죠
-* 소스코드 형상관리는 Github Repository 이용(https://github.com/)
+* ~~소스코드 형상관리는 Github Repository 이용(https://github.com/)~~ (완료)
 * DataBase, Application architecture 등 에 대한 부분은 추후 더 논의 해보도록 하죠... 
 
 ## 3. 계획
